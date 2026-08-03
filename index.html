@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dermis 365 - Advanced Pain-free Laser Hair Removal with 4 wavelengths. FDA-approved technology for permanent smooth skin. Book now!">
+    <meta name="keywords" content="laser hair removal, LHR, dermis 365, pain-free laser, hair free skin, FDA approved">
+    <title>Dermis 365 | Advanced Pain-Free Laser Hair Removal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+    <div class="nav-content">
+        <a href="#hero" class="logo">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+            </div>
+            Dermis 365
+        </a>
+        <ul class="nav-links">
+            <li><a href="#what">About LHR</a></li>
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <div class="nav-cta">
+            <a href="#booking" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.9rem;">Book Now</a>
+            <button class="hamburger" onclick="toggleMobile()" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#what" onclick="closeMobile()">About LHR</a>
+        <a href="#benefits" onclick="closeMobile()">Benefits</a>
+        <a href="#process" onclick="closeMobile()">Process</a>
+        <a href="#results" onclick="closeMobile()">Results</a>
+        <a href="#pricing" onclick="closeMobile()">Pricing</a>
+        <a href="#faq" onclick="closeMobile()">FAQ</a>
+        <a href="#booking" class="btn btn-primary" style="margin-top: 12px; text-align: center;" onclick="closeMobile()">Book Now</a>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="hero">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    US FDA Approved Technology
+                </div>
+                <h1>Laser Your Way to <span class="highlight">Smooth Skin!</span></h1>
+                <p class="hero-desc">Experience advanced, pain-free laser hair removal with our revolutionary 4-wavelength technology. Permanent results, zero compromises.</p>
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Safe & Painless
+                    </div>
+                    <div class="hero-feature">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Quick Sessions
+                    </div>
+                    <div class="hero-feature">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        FDA Approved
+                    </div>
+                    <div class="hero-feature">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Chill Tip Technology
+                    </div>
+                </div>
+                <div class="hero-price-tag">
+                    <div class="price-row">
+                        <span class="price-label">Targeted Areas from</span>
+                        <span class="price-amount">&#8377;1,199*</span>
+                        <span class="price-old">&#8377;2,225</span>
+                        <span class="price-saving">46% OFF</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price-label">Full Body Laser from</span>
+                        <span class="price-amount">&#8377;49,999*</span>
+                        <span class="price-old">&#8377;1,07,940</span>
+                        <span class="price-saving">54% OFF</span>
+                    </div>
+                </div>
+                <div class="hero-btns">
+                    <a href="#booking" class="btn btn-primary">Book Free Consultation</a>
+                    <a href="#what" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-form-wrapper" id="booking">
+                <div class="booking-card">
+                    <h3>Book Your Appointment</h3>
+                    <p class="subtitle">Get a free consultation with our dermatologists</p>
+                    <form id="bookingForm" onsubmit="handleSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="area">Treatment Area *</label>
+                            <select id="area" required>
+                                <option value="">Select treatment area</option>
+                                <option value="face">Face (Upper Lip, Chin, Sideburns)</option>
+                                <option value="underarms">Underarms</option>
+                                <option value="bikini">Bikini Area</option>
+                                <option value="legs">Full Legs</option>
+                                <option value="arms">Full Arms</option>
+                                <option value="back">Back</option>
+                                <option value="chest">Chest</option>
+                                <option value="fullbody">Full Body</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Anything specific you'd like us to know?</label>
+                            <textarea id="message" placeholder="Tell us about your concerns or questions..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit">Book Now &mdash; It's Free</button>
+                        <div class="form-trust">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            Your information is 100% secure &amp; confidential
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What is LHR -->
+<section class="section what-section" id="what">
+    <div class="container">
+        <div class="what-grid">
+            <div class="what-visual fade-up">
+                <h3>What is Laser Hair Removal?</h3>
+                <p>A medically advanced procedure that uses concentrated light energy to target and destroy hair follicles at the root, preventing future hair growth permanently.</p>
+                <a href="#booking" class="btn btn-white">Book Your Session</a>
+            </div>
+            <div class="what-content fade-up">
+                <h2>A Permanent Solution for <span class="highlight">Unwanted Hair</span></h2>
+                <p>Laser Hair Removal (LHR) is a non-invasive cosmetic procedure that uses concentrated beam of light (laser) to remove unwanted hair. The laser emits light that is absorbed by the pigment (melanin) in the hair follicles, converting it to heat which damages the hair follicle and inhibits future growth.</p>
+                <p>Unlike traditional methods like shaving, waxing, or threading, LHR targets the root of the hair, providing long-lasting and permanent reduction in hair growth. It's a safe, FDA-approved procedure suitable for most skin types.</p>
+                <div class="what-highlights">
+                    <div class="what-highlight">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <span>Quick Sessions</span>
+                    </div>
+                    <div class="what-highlight">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        <span>FDA Approved</span>
+                    </div>
+                    <div class="what-highlight">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                        <span>Pain-Free</span>
+                    </div>
+                    <div class="what-highlight">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        <span>Permanent Results</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits -->
+<section class="section" id="benefits">
+    <div class="container">
+        <div class="section-title fade-up">
+            <h2>Benefits of <span class="highlight">Laser Hair Removal</span></h2>
+            <p>Discover why thousands trust Dermis 365 for their hair removal journey</p>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card fade-up">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <h3>Permanent Solution</h3>
+                <p>Targets hair follicles at the root to prevent regrowth. Say goodbye to temporary fixes forever.</p>
+            </div>
+            <div class="benefit-card fade-up">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                </div>
+                <h3>Painless & Safe</h3>
+                <p>Advanced Chill Tip technology ensures a comfortable, pain-free experience with zero side effects.</p>
+            </div>
+            <div class="benefit-card fade-up">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <h3>Save Time</h3>
+                <p>Over 100 hours saved compared to regular waxing or shaving. Quick sessions, lasting results.</p>
+            </div>
+            <div class="benefit-card fade-up">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                </div>
+                <h3>Smooth Skin Always</h3>
+                <p>Enjoy soft, hair-free skin without cuts, irritation, or razor burn. Confidence in every touch.</p>
+            </div>
+            <div class="benefit-card fade-up">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <h3>Cost-Effective</h3>
+                <p>A one-time investment for long-lasting results. No more recurring costs of waxing or products.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Treatment Process -->
+<section class="section process-section" id="process">
+    <div class="container">
+        <div class="section-title fade-up">
+            <h2>Our <span class="highlight">Treatment Process</span></h2>
+            <p>Experience our scientifically-proven 4-step process for safe and effective laser hair reduction</p>
+        </div>
+        <div class="process-timeline">
+            <div class="process-step fade-up">
+                <div class="step-number">1</div>
+                <div class="step-img">
+                    <img src="assets/image2.png" alt="Area Marking" loading="lazy">
+                </div>
+                <h3>Area Marking</h3>
+                <p>Precise area identification by our expert dermatologists for targeted treatment</p>
+            </div>
+            <div class="process-step fade-up">
+                <div class="step-number">2</div>
+                <div class="step-img">
+                    <img src="assets/image3.png" alt="Pre-Treatment Prep" loading="lazy">
+                </div>
+                <h3>Pre-Treatment Prep</h3>
+                <p>Gentle shaving and skin preparation to ensure optimal laser effectiveness</p>
+            </div>
+            <div class="process-step fade-up">
+                <div class="step-number">3</div>
+                <div class="step-img">
+                    <img src="assets/image4.png" alt="Cooling Gel Application" loading="lazy">
+                </div>
+                <h3>Cooling Gel Application</h3>
+                <p>Soothing Chill Tip gel for maximum comfort during the procedure</p>
+            </div>
+            <div class="process-step fade-up">
+                <div class="step-number">4</div>
+                <div class="step-img">
+                    <img src="assets/image5.png" alt="Laser Application" loading="lazy">
+                </div>
+                <h3>Laser Application</h3>
+                <p>US FDA-approved laser treatment with our advanced 4-wavelength technology</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Treatment Areas -->
+<section class="section" id="areas">
+    <div class="container">
+        <div class="section-title fade-up">
+            <h2>Treatment <span class="highlight">Areas</span></h2>
+            <p>From face to full body, we've got you covered with precision targeting</p>
+        </div>
+        <div class="areas-grid">
+            <div class="area-card fade-up">
+                <div class="area-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 10-16 0"/></svg>
+                </div>
+                <h4>Face</h4>
+                <p>Upper Lip, Chin, Sideburns</p>
+            </div>
+            <div class="area-card fade-up">
+                <div class="area-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 01-6 6M6 8a6 6 0 006 6m-6-6v8m12-8v8"/></svg>
+                </div>
+                <h4>Underarms</h4>
+                <p>Painless & Quick</p>
+            </div>
+            <div class="area-card fade-up">
+                <div class="area-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                </div>
+                <h4>Bikini</h4>
+                <p>Complete Privacy</p>
+            </div>
+            <div class="area-card fade-up">
+                <div class="area-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                </div>
+                <h4>Full Legs</h4>
+                <p>Smooth & Hair-Free</p>
+            </div>
+            <div class="area-card fade-up">
+                <div class="area-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+                </div>
+                <h4>Full Arms</h4>
+                <p>Wrist to Shoulder</p>
+            </div>
+            <div class="area-card fade-up">
+                <div class="area-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <h4>Back</h4>
+                <p>Full Back Coverage</p>
+            </div>
+            <div class="area-card fade-up">
+                <div class="area-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                </div>
+                <h4>Chest</h4>
+                <p>Complete Chest Area</p>
+            </div>
+            <div class="area-card fade-up">
+                <div class="area-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                </div>
+                <h4>Full Body</h4>
+                <p>Complete Coverage</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Results / Before After -->
+<section class="section results-section" id="results">
+    <div class="container">
+        <div class="section-title fade-up">
+            <h2>Real <span class="highlight">Results</span></h2>
+            <p>See the transformative results our clients have achieved with Dermis 365</p>
+        </div>
+        <div class="results-grid">
+            <div class="result-card fade-up">
+                <div class="result-images">
+                    <div class="before" data-label="Before">
+                        <svg viewBox="0 0 80 80" width="60" height="60" fill="none" stroke="#C0392B" stroke-width="1.5"><rect x="10" y="10" width="60" height="60" rx="8"/><path d="M25 45 Q40 25 55 45" stroke-dasharray="3 3"/></svg>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="after" data-label="After">
+                        <svg viewBox="0 0 80 80" width="60" height="60" fill="none" stroke="#27AE60" stroke-width="1.5"><rect x="10" y="10" width="60" height="60" rx="8"/><circle cx="40" cy="40" r="15"/><path d="M33 40l5 5 9-10" stroke-width="2"/></svg>
+                    </div>
+                </div>
+                <div class="result-info">
+                    <h4>Upper Lip Hair Removal</h4>
+                    <p>Complete hair reduction visible after 4 sessions of treatment</p>
+                    <span class="result-area">Face - Upper Lip</span>
+                </div>
+            </div>
+            <div class="result-card fade-up">
+                <div class="result-images">
+                    <div class="before" data-label="Before">
+                        <svg viewBox="0 0 80 80" width="60" height="60" fill="none" stroke="#C0392B" stroke-width="1.5"><rect x="10" y="10" width="60" height="60" rx="8"/><path d="M25 45 Q40 25 55 45" stroke-dasharray="3 3"/></svg>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="after" data-label="After">
+                        <svg viewBox="0 0 80 80" width="60" height="60" fill="none" stroke="#27AE60" stroke-width="1.5"><rect x="10" y="10" width="60" height="60" rx="8"/><circle cx="40" cy="40" r="15"/><path d="M33 40l5 5 9-10" stroke-width="2"/></svg>
+                    </div>
+                </div>
+                <div class="result-info">
+                    <h4>Underarm Hair Removal</h4>
+                    <p>Smooth, hair-free underarms achieved in just 5 sessions</p>
+                    <span class="result-area">Underarms</span>
+                </div>
+            </div>
+            <div class="result-card fade-up">
+                <div class="result-images">
+                    <div class="before" data-label="Before">
+                        <svg viewBox="0 0 80 80" width="60" height="60" fill="none" stroke="#C0392B" stroke-width="1.5"><rect x="10" y="10" width="60" height="60" rx="8"/><path d="M25 45 Q40 25 55 45" stroke-dasharray="3 3"/></svg>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="after" data-label="After">
+                        <svg viewBox="0 0 80 80" width="60" height="60" fill="none" stroke="#27AE60" stroke-width="1.5"><rect x="10" y="10" width="60" height="60" rx="8"/><circle cx="40" cy="40" r="15"/><path d="M33 40l5 5 9-10" stroke-width="2"/></svg>
+                    </div>
+                </div>
+                <div class="result-info">
+                    <h4>Full Leg Hair Removal</h4>
+                    <p>90% hair reduction with our 6-session full body package</p>
+                    <span class="result-area">Full Legs</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section" id="testimonials">
+    <div class="container">
+        <div class="section-title fade-up">
+            <h2>What Our Clients <span class="highlight">Say</span></h2>
+            <p>Join thousands of satisfied clients who trust Dermis 365 for their hair removal journey</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card fade-up">
+                <div class="stars">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <blockquote>"I was always embarrassed about my facial hair. After just 3 sessions at Dermis 365, I finally feel confident enough to go makeup-free. The staff is incredibly gentle and professional."</blockquote>
+                <div class="testimonial-author">
+                    <div class="author-avatar">P</div>
+                    <div class="author-info">
+                        <h4>Priya Sharma</h4>
+                        <p>Face Treatment &bull; 6 sessions</p>
+                    </div>
+                </div>
+                <div class="testimonial-verified">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    Verified Client
+                </div>
+            </div>
+            <div class="testimonial-card fade-up">
+                <div class="stars">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <blockquote>"The 4-wavelength technology is truly revolutionary. Even my tanned skin was treated safely. I've saved so much time and money compared to waxing. Highly recommend Dermis 365!"</blockquote>
+                <div class="testimonial-author">
+                    <div class="author-avatar">A</div>
+                    <div class="author-info">
+                        <h4>Ananya Patel</h4>
+                        <p>Full Body &bull; 6 sessions</p>
+                    </div>
+                </div>
+                <div class="testimonial-verified">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    Verified Client
+                </div>
+            </div>
+            <div class="testimonial-card fade-up">
+                <div class="stars">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <blockquote>"As a man, I was hesitant about laser treatment. But the team at Dermis 365 made me feel completely comfortable. My back and chest are now hair-free. The results speak for themselves!"</blockquote>
+                <div class="testimonial-author">
+                    <div class="author-avatar">R</div>
+                    <div class="author-info">
+                        <h4>Rahul Mehta</h4>
+                        <p>Back & Chest &bull; 8 sessions</p>
+                    </div>
+                </div>
+                <div class="testimonial-verified">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    Verified Client
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Dermis 365 -->
+<section class="section why-section" id="why">
+    <div class="container">
+        <div class="section-title fade-up">
+            <h2>Why <span class="highlight">Dermis 365?</span></h2>
+            <p>We're not just a clinic. We're your partners in confidence and self-care.</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card fade-up">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                </div>
+                <h3>US FDA Approved</h3>
+                <p>Our equipment meets the highest international safety standards. Your safety is our top priority.</p>
+            </div>
+            <div class="why-card fade-up">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                </div>
+                <h3>4 Wavelength Technology</h3>
+                <p>The only clinic in the region offering 4 different wavelengths to treat all skin types safely.</p>
+            </div>
+            <div class="why-card fade-up">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                </div>
+                <h3>Expert Dermatologists</h3>
+                <p>Our team of certified dermatologists ensures personalized treatment plans for every client.</p>
+            </div>
+            <div class="why-card fade-up">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                </div>
+                <h3>Chill Tip Comfort</h3>
+                <p>Our proprietary Chill Tip cooling system keeps your skin comfortable throughout the entire treatment, making it virtually pain-free.</p>
+            </div>
+            <div class="why-card fade-up">
+                <div class="why-card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <h3>Transparent Pricing</h3>
+                <p>No hidden costs or surprise charges. What you see is what you pay, with flexible EMI options available.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Equipment Comparison -->
+<section class="section compare-section" id="compare">
+    <div class="container">
+        <div class="section-title fade-up">
+            <h2>Compare Our <span class="highlight">4 Wavelengths</span></h2>
+            <p>Advanced technology that adapts to your unique skin type and hair color</p>
+        </div>
+        <div class="compare-table-wrapper fade-up">
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>755nm Alexandrite</th>
+                        <th>808nm Classic Diode</th>
+                        <th>940nm Advanced Diode</th>
+                        <th>1064nm Nd:YAG</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Best For</td>
+                        <td>Fine, light hair on fair skin</td>
+                        <td>Most skin types (Gold Standard)</td>
+                        <td>Deep roots & micro-vessels</td>
+                        <td>Dark or tanned skin</td>
+                    </tr>
+                    <tr>
+                        <td>Melanin Absorption</td>
+                        <td><span class="wavelength-badge">High</span></td>
+                        <td><span class="wavelength-badge">Medium</span></td>
+                        <td><span class="wavelength-badge">Medium-High</span></td>
+                        <td><span class="wavelength-badge">Low</span></td>
+                    </tr>
+                    <tr>
+                        <td>Penetration Depth</td>
+                        <td>Shallow</td>
+                        <td>Medium</td>
+                        <td>Medium-Deep</td>
+                        <td>Deep</td>
+                    </tr>
+                    <tr>
+                        <td>Fair Skin</td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="cross">&#10005;</span></td>
+                    </tr>
+                    <tr>
+                        <td>Medium Skin</td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="check">&#10003;</span></td>
+                    </tr>
+                    <tr>
+                        <td>Dark / Tanned Skin</td>
+                        <td><span class="cross">&#10005;</span></td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="check">&#10003;</span></td>
+                    </tr>
+                    <tr>
+                        <td>Fine Hair</td>
+                        <td class="compare-best"><span class="check">&#10003;</span> <strong>Best</strong></td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="cross">&#10005;</span></td>
+                    </tr>
+                    <tr>
+                        <td>Coarse Hair</td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td class="compare-best"><span class="check">&#10003;</span> <strong>Best</strong></td>
+                        <td><span class="check">&#10003;</span></td>
+                        <td><span class="check">&#10003;</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing -->
+<section class="section pricing-section" id="pricing">
+    <div class="container">
+        <div class="section-title fade-up">
+            <h2>Transparent <span class="highlight">Pricing</span></h2>
+            <p>No hidden costs. No surprises. Just honest pricing for exceptional results.</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card fade-up">
+                <h3>Targeted Areas</h3>
+                <p class="pricing-desc">Perfect for specific areas</p>
+                <div class="pricing-amount">
+                    <span class="price">&#8377;1,199</span>
+                    <span class="old-price">&#8377;2,225</span>
+                    <p class="per">per session onwards</p>
+                </div>
+                <ul class="pricing-features">
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Upper Lip, Chin, Underarms
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Single Area Treatment
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        FDA Approved Technology
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Free Consultation
+                    </li>
+                </ul>
+                <a href="#booking" class="btn btn-outline" style="width: 100%;">Book Now</a>
+            </div>
+            <div class="pricing-card popular fade-up">
+                <h3>Full Body</h3>
+                <p class="pricing-desc">Complete hair removal solution</p>
+                <div class="pricing-amount">
+                    <span class="price">&#8377;49,999</span>
+                    <span class="old-price">&#8377;1,07,940</span>
+                    <p class="per">for 6 sessions</p>
+                </div>
+                <ul class="pricing-features">
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Full Body Coverage
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        6 Sessions Package
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        4 Wavelength Technology
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Free Consultation + Follow-ups
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        <strong>54% Savings</strong>
+                    </li>
+                </ul>
+                <a href="#booking" class="btn btn-primary" style="width: 100%;">Book Full Body</a>
+            </div>
+            <div class="pricing-card fade-up">
+                <h3>Custom Package</h3>
+                <p class="pricing-desc">Tailored to your needs</p>
+                <div class="pricing-amount">
+                    <span class="price">Custom</span>
+                    <p class="per">based on consultation</p>
+                </div>
+                <ul class="pricing-features">
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Multiple Areas
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Flexible Session Count
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        Personalized Treatment Plan
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+                        EMI Options Available
+                    </li>
+                </ul>
+                <a href="#booking" class="btn btn-outline" style="width: 100%;">Get Quote</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq-section" id="faq">
+    <div class="container">
+        <div class="section-title fade-up">
+            <h2>Frequently Asked <span class="highlight">Questions</span></h2>
+            <p>Everything you need to know about laser hair removal at Dermis 365</p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item fade-up">
+                <button class="faq-question">
+                    Is laser hair removal painful?
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Our Chill Tip technology ensures a virtually pain-free experience. Most clients describe the sensation as a light rubber band snap. We also use cooling gel and can adjust settings for your comfort level.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item fade-up">
+                <button class="faq-question">
+                    How many sessions will I need?
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Typically, 6-8 sessions are recommended for optimal results, spaced 4-6 weeks apart. The exact number depends on your hair type, skin tone, and the treatment area. Our dermatologists will create a personalized plan for you.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item fade-up">
+                <button class="faq-question">
+                    Is laser hair removal safe for all skin types?
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Yes! Our unique 4-wavelength technology allows us to safely treat all skin types, including dark and tanned skin. The 1064nm Nd:YAG wavelength is specifically designed for darker skin tones, making us one of the few clinics that can offer safe treatment to everyone.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item fade-up">
+                <button class="faq-question">
+                    What is the downtime after treatment?
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        There is zero downtime! You can return to your daily activities immediately after treatment. Some mild redness or sensitivity may occur for a few hours, which is completely normal and subsides quickly.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item fade-up">
+                <button class="faq-question">
+                    Are the results permanent?
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Laser hair removal provides permanent hair reduction. After completing your treatment sessions, you can expect 80-90% permanent hair reduction. Some maintenance sessions may be needed annually for optimal results.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item fade-up">
+                <button class="faq-question">
+                    What makes Dermis 365 different from other clinics?
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        We are the only clinic offering 4 different wavelengths (755nm, 808nm, 940nm, 1064nm) in one device, allowing us to customize treatment for every skin type and hair color. Our US FDA-approved equipment, expert dermatologists, and commitment to ethical, transparent pricing set us apart.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Banner -->
+<section class="cta-banner">
+    <div class="container" style="position: relative; z-index: 1;">
+        <h2>Ready to Start Your Hair-Free Journey?</h2>
+        <p>Book your free consultation today and take the first step towards smooth, confident skin.</p>
+        <a href="#booking" class="btn btn-white">Book Free Consultation Now</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Dermis 365</h3>
+                <p>Advanced pain-free laser hair removal with 4-wavelength technology. Your trusted partner in achieving smooth, hair-free skin. US FDA approved. Expert dermatologists. Ethical care.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#what">About LHR</a></li>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#process">Treatment Process</a></li>
+                    <li><a href="#results">Results</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Treatments</h4>
+                <ul class="footer-links">
+                    <li><a href="#areas">Face</a></li>
+                    <li><a href="#areas">Underarms</a></li>
+                    <li><a href="#areas">Full Body</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    +91 XXXXX XXXXX
+                </p>
+                <p>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    info@dermis365.com
+                </p>
+                <p>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    Visit Our Clinic
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dermis 365. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="#" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+                <a href="#" aria-label="Twitter">
+                    <svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
